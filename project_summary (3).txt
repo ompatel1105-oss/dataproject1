@@ -1,0 +1,47 @@
+CUSTOMER DATA ANALYSIS PROJECT - SUMMARY
+
+This project is based on customer data analysis using Python in Jupyter Notebook.
+
+The main purpose of this project is to clean, process, and analyze customer-related data. 
+The dataset contains useful customer information such as age, gender, income, purchase frequency, 
+average order value, customer tenure, and churn status.
+
+In the beginning, the dataset was loaded into Python using Pandas. 
+After loading the data, the structure of the dataset was checked using functions like:
+- head()
+- info()
+- describe()
+- columns
+
+Then, data cleaning was performed. 
+During this step, it was found that the column names were written in lowercase, such as:
+- age
+- gender
+- income
+
+Because of this, errors occurred when using names like Age, Gender, and Income.
+These issues were solved by checking the actual column names and updating the code correctly.
+
+After cleaning, exploratory data analysis (EDA) was performed.
+Different types of graphs were created to understand customer behavior:
+- Age distribution histogram
+- Income distribution histogram
+- Gender comparison
+- Churn analysis
+- Purchase behavior analysis
+
+The project also included SQL file handling, where data was connected using SQLite.
+Some SQL errors were encountered because the table name did not match, and this was part of the debugging process.
+
+Overall, this project helped in learning:
+1. How to load data
+2. How to clean column names
+3. How to solve Python and Pandas errors
+4. How to create visualizations
+5. How to analyze customer behavior
+
+FINAL CONCLUSION:
+This is a beginner-friendly data analysis project that demonstrates the complete workflow of:
+Data Loading → Data Cleaning → Data Analysis → Data Visualization → Error Solving
+
+This project is useful for academic submission, viva, and practical understanding of Python data analysis.
